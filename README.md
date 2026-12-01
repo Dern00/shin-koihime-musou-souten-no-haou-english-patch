@@ -73,7 +73,6 @@ When reporting a problem, include the patch version, where it happened, and step
 - Encouragement Formation description while in battle has final letter of "rate" split between lines
 - Karon addressing Kazuto as Kazuto-cchi in first meeting and then dropping a "c" from "cchi" later
 - The end of Otome chapter large Japanese characters that appear on the screen will be localized (this is already prepped, the second game already has this localized in it's shipped patch)
-- Terms shared between the three games scripts will receive a final review to ensure consistency.
 
 ## Credits
 
