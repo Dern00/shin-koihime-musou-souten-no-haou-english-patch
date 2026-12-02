@@ -68,11 +68,6 @@ The release includes a SHA-256 checksum for the ZIP. See [release metadata](RELE
 
 When reporting a problem, include the patch version, where it happened, and steps to reproduce it. For text issues, a screenshot or a short quote helps locate the passage.
 
-## Known issues to be fixed in the next update which should land later this week when usage resets
-- Some attack descriptions in review screen before battle have words split between lines
-- Encouragement Formation description while in battle has final letter of "rate" split between lines
-- Karon addressing Kazuto as Kazuto-cchi in first meeting and then dropping a "c" from "cchi" later
-- The end of Otome chapter large Japanese characters that appear on the screen will be localized (this is already prepped, the second game already has this localized in it's shipped patch)
 
 ## Credits
 
