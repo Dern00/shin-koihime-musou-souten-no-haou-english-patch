@@ -1,8 +1,10 @@
 Shin Koihime † Musou -Kakumei- Souten no Haou English Patch
-Version 1.2.5
+Version 1.2.6
 
 Full English patch for the main story, character routes, battles, menus,
-and extras. Version 1.2.5 fixes long pauses when advancing past merged dialogue.
+and extras. Version 1.2.6 aligns names, titles, places, and battle terminology
+across the trilogy. It also updates location banners, improves battle
+tooltips, and localizes the Otome Saga ending artwork.
 
 REQUIREMENTS
 

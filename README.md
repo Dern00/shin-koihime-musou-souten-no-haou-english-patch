@@ -4,11 +4,11 @@
 
 An English translation patch for BaseSon’s original Japanese Windows release of *Shin Koihime † Musou -Kakumei- Souten no Haou* (真・恋姫†夢想-革命- 蒼天の覇王).
 
-**v1.2.5 · Full English patch for the main story, character routes, battles, menus, and extras**
+**v1.2.6 · Full English patch for the main story, character routes, battles, menus, and extras**
 
-[![Download v1.2.5](download.svg)](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch/releases/download/v1.2.5/Shin_Koihime_Musou_Souten_no_Haou_English_Patch_v1.2.5.zip)
+[![Download v1.2.6](download.svg)](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch/releases/download/v1.2.6/Shin_Koihime_Musou_Souten_no_Haou_English_Patch_v1.2.6.zip)
 
-**Already have v1.2.4?** The [v1.2.5 hotfix (301 MiB)](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch/releases/download/v1.2.5/Souten_no_Haou_v1.2.4_to_v1.2.5_Hotfix.zip) is all you need. Close the game and extract it over your v1.2.4 installation, replacing the existing files.
+For a fresh install or an upgrade from any earlier English patch, download the full v1.2.6 ZIP. It includes the trilogy terminology updates, corrected location banners, revised battle tooltips, and the localized Otome Saga ending reveal.
 
 [Installation](#installation) · [Existing saves](#existing-saves) · [Removing the patch](#removing-the-patch) · [Report an issue](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch/issues)
 
@@ -37,7 +37,7 @@ This release targets the base game. A separately distributed Append package is o
 
 1. Close the game and its launcher.
 2. Open the game folder containing `bootmenu.exe` and `souten.exe`. Back up any existing copies of the files listed below and keep a separate copy of your saves.
-3. Download the [v1.2.5 release ZIP](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch/releases/tag/v1.2.5). Extract the patch into the game folder, preserving the `config` and `html` subfolders, and accept file replacements.
+3. Download the [v1.2.6 release ZIP](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch/releases/tag/v1.2.6). Extract the patch into the game folder, preserving the `config` and `html` subfolders, and accept file replacements.
 4. Open `bootmenu.exe` and choose **Launch Game**. Load a save or start a new game.
 
 | Patch file | Destination |

@@ -1,19 +1,19 @@
 {
-  "version": "1.2.5",
-  "tag": "v1.2.5",
+  "version": "1.2.6",
+  "tag": "v1.2.6",
   "platform": "Windows",
   "game": "Shin Koihime † Musou -Kakumei- Souten no Haou",
   "distribution": "manual ZIP",
   "asset": {
-    "name": "Shin_Koihime_Musou_Souten_no_Haou_English_Patch_v1.2.5.zip",
-    "bytes": 973533221,
-    "sha256": "72fc5e85c95b20fb89db6846af0c7564a2dff43c58d7b8bfc7db4af34e810b54"
+    "name": "Shin_Koihime_Musou_Souten_no_Haou_English_Patch_v1.2.6.zip",
+    "bytes": 974737891,
+    "sha256": "5038324ec1ad72bedc8bc100d34b6c54c31cfe6efd26989d383b7abe7e2150b2"
   },
   "patch_files": [
     {
       "path": "update99.int",
-      "sha256": "2f98c78c6a4fce8022f3398f8c48cb92d3d86f45dda3eedef703eb2e1de7e099",
-      "bytes": 318935214
+      "sha256": "9685594363703c7ac238049ce158ee60b4ec95f7de62a6bb1a76c1bb3152f4ec",
+      "bytes": 320228422
     },
     {
       "path": "movie.int",
@@ -67,8 +67,8 @@
     },
     {
       "path": "html/manual/html/battlepart.html",
-      "sha256": "6a6f8503e687c52211171ff8c8962a9d93a4d3e4feef82e50aa7dd76eab3ad8a",
-      "bytes": 4460
+      "sha256": "762f970f761c85f9a7dd238c51eef7761c27aaa2e4fee33291ddcc70efa14893",
+      "bytes": 4877
     },
     {
       "path": "html/manual/html/character.html",
@@ -77,8 +77,8 @@
     },
     {
       "path": "html/manual/html/chr_gi.html",
-      "sha256": "54b048c568872d33b50718f7bb06ac992933e7fc50c3ca2105a2f32920bc028a",
-      "bytes": 3244
+      "sha256": "1f2f09a74e10615c53d762233e0e867dfca5511d45635b7ffe624c0098e0e663",
+      "bytes": 3241
     },
     {
       "path": "html/manual/html/chr_go.html",
@@ -92,8 +92,8 @@
     },
     {
       "path": "html/manual/html/chr_shoku.html",
-      "sha256": "c44e8c662ae869b75fe29e53b9aa5ff94182e5188aea23d0776671c94a9f838b",
-      "bytes": 3452
+      "sha256": "7cbbc14970bcc656222c3b0f5b27da100e94929c463b6d1bcc42ed3d5d087d1e",
+      "bytes": 3451
     },
     {
       "path": "html/manual/html/chr_sonota1.html",
@@ -102,7 +102,7 @@
     },
     {
       "path": "html/manual/html/chr_sonota2.html",
-      "sha256": "747b3316354532cd9a00abe0bd96e1d77b8860371c89f03a5d06ae5d2b422f38",
+      "sha256": "a9295a4569ea7c3fada57e79e989fd38e0de2db7b075d573314b4affd87fa29d",
       "bytes": 2887
     },
     {

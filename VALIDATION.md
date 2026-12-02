@@ -82,3 +82,11 @@ These checks covered the working Windows installation and selected saves. Compat
 ## Version 1.2.5
 
 - Verified direct advancement past 1,272 retired empty pages across 202 scripts. Checked 729 active scenario files and tested two Chapter 1 transitions from New Game.
+
+## Version 1.2.6
+
+- Checked all 51 location banner IDs in both sizes. Spot-checked the Chapter 3, 7 and 14 banners in game, plus the Battle for Kakou briefing, replay prompt and save preview.
+- Verified six four-line geography passages with Auto and a timed passage with Bold and Auto. Checked long imperial titles in Gradient, Panel, Classic, backlog, Save and Load.
+- Checked 788 battle description fields for fit. Tested the Peach Garden Oath variants and Prestige of the Ryuu Banner on the battle HUD, then triggered Red Cliffs Inferno and checked the active Burn tooltip.
+- Played the localized Otome Saga ending reveal and loaded a checkpoint made by v1.2.5 at the Ten Attendants passage. Targeted scene and battle shortcuts were used in the test copy.
+- Verified the 28 patch files and installation guide in the full ZIP by SHA-256.
