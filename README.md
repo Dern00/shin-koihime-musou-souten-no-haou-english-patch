@@ -14,6 +14,8 @@ For a fresh install or an upgrade from any earlier English patch, download the f
 
 [Second game in the trilogy · Songo no Ketsumyaku English Patch](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch)
 
+[Third game in the trilogy · Ryuuki no Taibou English Patch](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch)
+
 ## Features
 
 - English story dialogue, narration, choices, and character routes, including the illustrated ending.
