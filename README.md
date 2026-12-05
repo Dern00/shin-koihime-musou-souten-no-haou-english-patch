@@ -6,6 +6,8 @@ An English translation patch for BaseSon’s original Japanese Windows release o
 
 **v1.2.6 · Full English patch for the main story, character routes, battles, menus, and extras**
 
+**Base game only.** The separately distributed Append (add-on) content was not translated and is not included in this patch.
+
 [![Download v1.2.6](download.svg)](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch/releases/download/v1.2.6/Shin_Koihime_Musou_Souten_no_Haou_English_Patch_v1.2.6.zip)
 
 For a fresh install or an upgrade from any earlier English patch, download the full v1.2.6 ZIP. It includes the trilogy terminology updates, corrected location banners, revised battle tooltips, and the localized Otome Saga ending reveal.
@@ -32,8 +34,6 @@ For a fresh install or an upgrade from any earlier English patch, download the f
 
 - Your own installed copy of the original Japanese Windows base game.
 - A Windows setup that can already launch the Japanese game. Keep the Japanese locale or compatible environment you normally use for it.
-
-This release targets the base game. A separately distributed Append package is outside its scope.
 
 ## Installation
 
