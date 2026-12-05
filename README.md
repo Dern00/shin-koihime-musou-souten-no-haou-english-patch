@@ -56,6 +56,16 @@ For a fresh install or an upgrade from any earlier English patch, download the f
 
 The release ZIP contains the loose patch files and a plain-text installation guide.
 
+### New Game or Main Story opens an exit prompt
+
+A player who installed the official **Ver. 2.0 game update** before the English patch reported that selecting **New Game** or **Main Story** brought up an exit prompt. They could start a new game after removing three official update files from the game folder. [Player’s report and screenshots](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch/issues/1#issuecomment-7441166695)
+
+If you see the same prompt on Ver. 2.0, you can try their workaround:
+
+1. Close the game and launcher. Create a backup folder outside the game folder.
+2. Move only `update01.int`, `update05.int`, and `update06.int` into the backup folder. Keep the English patch file `update99.int` in the game folder.
+3. Relaunch and try **New Game → Main Story**. To undo the workaround, close the game and launcher and move the three files back.
+
 ## Existing saves
 
 The patch uses the original save folder. Use **Open Save Folder** in the launcher to find it. Selected existing saves were used during testing. Saved previews and backlog entries may still show text captured by an earlier build. Start a new game for a clean English backlog. The separate launcher title bar uses the original Japanese product name for its installation check. The game window uses the English title.
