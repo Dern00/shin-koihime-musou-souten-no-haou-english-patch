@@ -22,6 +22,15 @@ If you use BaseSon’s official Ver. 2.0 update, **keep all three official files
 3. Copy the smaller `update99.int` from the hotfix ZIP into the game folder. Keep both English archives alongside the three official files.
 4. Launch the game and choose **New Game** to start the main story.
 
+**Your folder should look like this**
+
+Look for these two English patch archives in the folder containing `souten.exe`.
+
+```text
+update98.int    Full English patch (renamed)    320,228,422 bytes
+update99.int    Ver. 2.0 compatibility hotfix   3,643,781 bytes
+```
+
 [Installation](#installation) · [Existing saves](#existing-saves) · [Removing the patch](#removing-the-patch) · [Report an issue](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch/issues)
 
 [Second game in the trilogy · Songo no Ketsumyaku English Patch](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch)
